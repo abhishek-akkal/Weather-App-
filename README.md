@@ -14,6 +14,12 @@ The background and weather visuals also change dynamically based on the current 
 
 ---
 
+## 📸 Preview
+
+[Watch Weather App Demo](https://lnkd.in/p/gsVVC6pH)
+
+---
+
 ## ✨ Features
 
 - 🔍 Search weather by city
